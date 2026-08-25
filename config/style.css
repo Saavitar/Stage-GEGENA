@@ -1,0 +1,70 @@
+/*Affichage du header*/
+#header{
+  height: 150px;
+  text-align: center;
+}
+
+#urca{
+  height: 100px;
+  width: 150px;
+  float: left;
+}
+
+#dst{
+  heigth: 100px;
+  width: 150px;
+  float: right;
+}
+
+/*Alignement des cases pour l'ajout d'echantillon*/
+label{
+  display: block;
+  float: left;
+  width: 250px;
+  text-align: center;
+}
+
+.button{
+  margin-top: 2px;
+  margin-left: 5px;
+}
+
+/*Mise en forme des liens*/
+/*
+ul{
+  padding: 0;
+  width: 100%;
+}
+
+li{
+  display: inline;
+}
+
+a{
+  outline: none;
+  text-decoration: none;
+  display: inline-block;
+  width: 19.5%;
+  margin-right: 0.625%;
+  text-align: center;
+  line-height: 3;
+  color: black;
+}
+
+li:last-child a{
+  margin-right: 0;
+}
+
+a:link, a:visited, a:focus{
+  background: blue;
+}
+
+a:hover{
+  background: green;
+}
+
+a:active{
+  background: brown;
+  color: white;
+}
+*/

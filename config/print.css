@@ -1,0 +1,10 @@
+@media print {
+  button {display: none;}
+  .button {display: none;}
+  #titre{display: none;}
+  p {display: none;}
+  #case{display: none;}
+  #ajout_liste{display: none;}
+  #tri{display: none;}
+  #recherche{display: none;}
+}
